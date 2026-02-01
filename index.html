@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Practice</title>
+    <!-- daisy UI cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <!-- tailwind cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- sweet aler2 cdn -->
+     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body class="bg-gray-100 flex justify-center items-center min-h-screen">
+
+    <div class="mockup-phone border-primary">
+        <div class="mockup-phone-camera"></div>
+        <div class="mockup-phone-display">
+            <div class="artboard artboard-demo phone-1 bg-neutral-900 text-white flex flex-col justify-start p-4">
+                
+                <div class="mt-10 text-center">
+                    <div class="stat-title text-gray-400">Available Balance</div>
+                    <div id="ballance" class="stat-value text-4xl font-bold">9400</div>
+                </div>
+
+                <div class="divider divider-neutral"></div>
+
+                <div class="flex gap-2 justify-center mb-6">
+                    <button id="add-money-button" class="btn btn-sm btn-outline btn-primary">Add Money</button>
+                    <button id="cash-out-button" class="btn btn-sm btn-outline btn-secondary">Cash Out</button>
+                </div>
+
+                <div class="card bg-base-100 w-full shadow-xl text-neutral">
+                    <div class="card-body p-4">
+
+
+                      <!-- add money part -->
+                        <fieldset id="tk-add-set" class="fieldset">
+                            <label class="label p-0"><span class="label-text">Amount</span></label>
+                            <input id="amount-add" type="number" class="input input-bordered w-full" placeholder="Type amount" />
+                            
+                            <label class="label p-0 mt-2"><span class="label-text">PIN</span></label>
+                            <input id="pin-add" type="password" class="input input-bordered w-full" placeholder="Type pin" />
+                            
+                            <div class="text-xs my-2">
+                                <a class="link link-hover">Forgot PIN?</a>
+                            </div>
+                            
+                            <button id="tk-add-korar-button" class="btn btn-neutral btn-block mt-4">Add TK</button>
+                        </fieldset>
+
+                        <!-- cash out part -->
+                         <fieldset id="cash-out-set"  class="fieldset hidden">
+                            <label class="label p-0"><span class="label-text">Amount</span></label>
+                            <input id="cashout-amount-add" type="number" class="input input-bordered w-full" placeholder="Type amount" />
+                            
+                            <label class="label p-0 mt-2"><span class="label-text">PIN</span></label>
+                            <input id="cashout-pin-add" type="password" class="input input-bordered w-full" placeholder="Type pin" />
+                            
+                            <div class="text-xs my-2">
+                                <a class="link link-hover">Forgot PIN?</a>
+                            </div>
+                            
+                            <button id="tk-uthanor-button" class="btn btn-neutral btn-block mt-4">Withdraw</button>
+                        </fieldset>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="javaScript.js"></script>
+</body>
+</html>
